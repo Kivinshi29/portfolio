@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <a href="" class="logo">Portfolio</a>
+        <ul>
+            <li class="active"><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#projects">Achivements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <div class="bars-animation">
+        <div class="bar" style="--i:6"></div>
+        <div class="bar" style="--i:5"></div>
+        <div class="bar" style="--i:4"></div>
+        <div class="bar" style="--i:3"></div>
+        <div class="bar" style="--i:2"></div>
+        <div class="bar" style="--i:1"></div>
+    </div>
+
+    <section class="home">
+        <div class="home-info">
+            <h1>Kivinshi Patel</h1>
+            <h2>I'm a
+                <span style="--i:2" data-text="Full Stack Developer">Full Stack Developer</span>
+                <span style="--i:1" data-text="AI/ML">AI/ML</span>
+            </h2>
+            <p>I am a passionate full stack developer who enjoys building complete web applications and turning ideas
+                into practical solutions. I focus on creating user-friendly, efficient, and scalable experiences while
+                continuously learning and improving my skills. I enjoy solving problems, taking on new challenges, and
+                growing as a developer through real-world projects.</p>
+            <div class="btn-sci">
+                <a href="#" class="btn">Download CV</a>
+                <div class="sci">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <div class="img-item">
+                    <img src="profile-photo.jpg" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= SKILLS SECTION ================= -->
+<section id="skills" class="skills-section slide-left">
+
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill-card blue">
+            <h3>Languages</h3>
+            <span>C</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>SQL</span>
+            <span>JavaScript</span>
+            <span>HTML</span>
+            <span>CSS</span>
+        </div>
+
+        <div class="skill-card green">
+            <h3>Skills</h3>
+            <span>Web Development</span>
+            <span>Frontend Development</span>
+            <span>Machine Learning Basics</span>
+            <span>Git & GitHub</span>
+        </div>
+
+        <div class="skill-card purple">
+            <h3>Tools</h3>
+            <span>VS Code</span>
+            <span>GitHub</span>
+            <span>Jupyter Notebook</span>
+            <span>Google Colab</span>
+        </div>
+
+        <div class="skill-card orange">
+            <h3>Libraries</h3>
+            <span>NumPy</span>
+            <span>Pandas</span>
+            <span>Matplotlib</span>
+            <span>Seaborn</span>
+            <span>Scikit-learn</span>
+            <span>OpenCV</span>
+        </div>
+    </div>
+</section>
+
+<!-- ================= PROJECTS SECTION ================= -->
+<section id="projects" class="projects-section slide-right">
+
+    <h2 class="section-title">Projects</h2>
+
+    <div class="projects-container">
+        <div class="project-card purple">
+            <h3>Household Waste Classification</h3>
+            <p>
+                Deep learning based image classification using VGG16 and Xception.
+                Achieved <b>94.17%</b> accuracy using transfer learning.
+            </p>
+            <div class="tags">
+                <span>Python</span>
+                <span>TensorFlow</span>
+                <span>Keras</span>
+                <span>OpenCV</span>
+                <span>VGG16</span>
+                <span>Xception</span>
+            </div>
+        </div>
+
+        <div class="project-card green">
+            <h3>Rainfall Prediction Using LSTM</h3>
+            <p>
+                Time-series rainfall forecasting using stacked LSTM models.
+                Achieved R² score of 0.65.
+            </p>
+            <div class="tags">
+                <span>Python</span>
+                <span>LSTM</span>
+                <span>TensorFlow</span>
+                <span>Pandas</span>
+                <span>NumPy</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="achievements" class="achievements-section slide-up">
+    <h2 class="section-title">Achievements</h2>
+
+    <div class="achievements-container">
+        <div class="achievement-card">
+            🏆 Presented research paper on Rainfall Prediction using LSTM at GRAINS 2024 Conference
+        </div>
+
+        <div class="achievement-card">
+            🚀 Represented college in GTU Ideathon with AI-based environmental solution
+        </div>
+
+        <div class="achievement-card">
+            🧠 State Level Project Presentation on Household Waste Classification (IEEE SCET)
+        </div>
+    </div>
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+<section id="contact" class="contact-section slide-up">
+
+    <h2 class="section-title">Get In Touch</h2>
+
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="contact-box">
+                <i class="fa-solid fa-phone"></i>
+                <p>+91-6351062918</p>
+            </div>
+
+            <div class="contact-box">
+                <i class="fa-solid fa-envelope"></i>
+                <p>kivinshipatel@gmail.com</p>
+            </div>
+
+            <div class="contact-box">
+                <i class="fa-brands fa-linkedin"></i>
+                <a href="https://linkedin.com/in/kivinshi-patel-99b0a9294" target="_blank">LinkedIn</a>
+            </div>
+
+            <div class="contact-box">
+                <i class="fa-brands fa-github"></i>
+                <a href="https://github.com/Kivinshi29" target="_blank">GitHub</a>
+            </div>
+        </div>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea placeholder="Your Message"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+</section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
